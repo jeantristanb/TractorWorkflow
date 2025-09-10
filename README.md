@@ -22,6 +22,9 @@ The workflow is organized into three main modules:
 
 -------------------------------------
 
+## News
+* docker image build
+* container and singularity process : `-profile slurmSingularity`
 ## Documentation
 **Full documentation (installation instructions, available parameters, and examples) is available here:** <br>
 [https://atkinson-lab.github.io/TractorWorkflow/](https://atkinson-lab.github.io/TractorWorkflow/)
